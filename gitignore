@@ -1,0 +1,42 @@
+# ===== Compilados Java =====
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# ===== Build do NetBeans / Ant =====
+/build/
+/dist/
+/nbbuild/
+/out/
+
+# ===== Configurações privadas do NetBeans =====
+# (caminhos locais de cada máquina; NÃO versionar)
+/nbproject/private/
+.nb-gradle/
+
+# ===== Outras IDEs =====
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# ===== Logs e temporários =====
+*.log
+hs_err_pid*
+replay_pid*
+*.tmp
+*.bak
+*.swp
+*~
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+desktop.ini
